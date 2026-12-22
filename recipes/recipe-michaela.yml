@@ -17,7 +17,6 @@ modules:
           - net.lutris.Lutris # Battle.net (StarCraft II) via Wine
           - org.jellyfin.JellyfinDesktop # client for the Jellyfin server on melisandre
           - org.kde.krdc # RDP client for KRdp on melisandre
-          - com.ledger.LedgerLive # Ledger hardware wallet; udev rules in files/michaela/usr/lib/udev/rules.d/20-hw1.rules
 
   - type: kargs
     kargs:
