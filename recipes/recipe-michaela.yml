@@ -17,6 +17,7 @@ modules:
           - net.lutris.Lutris # Battle.net (StarCraft II) via Wine
           - org.jellyfin.JellyfinDesktop # client for the Jellyfin server on melisandre
           - org.kde.krdc # RDP client for KRdp on melisandre
+          - com.ledger.LedgerLive # Ledger hardware wallet; udev rules in files/michaela/usr/lib/udev/rules.d/20-hw1.rules
 
   - type: kargs
     kargs:
@@ -25,6 +26,6 @@ modules:
   - type: files
     files:
       - source: michaela
-        destination: / # michaela-only files, e.g. the ssh_config entry for melisandre
+        destination: / # michaela-only files, e.g. the ssh_config entry for melisandre, Ledger udev rules
 
   - type: signing # this sets up the proper policy & signing files for signed images to work fully
